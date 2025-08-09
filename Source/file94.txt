@@ -1,3 +1,0 @@
-This is a sample text for file 94. This file is generated for testing purposes.
-Additional data line for file 94.
-End of the sample file.

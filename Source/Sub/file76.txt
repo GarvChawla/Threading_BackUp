@@ -1,3 +1,0 @@
-This is a sample text for file 76. This file is generated for testing purposes.
-Additional data line for file 76.
-End of the sample file.
