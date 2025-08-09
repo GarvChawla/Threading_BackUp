@@ -1,0 +1,3 @@
+This is a sample text for file 38. This file is generated for testing purposes.
+Additional data line for file 38.
+End of the sample file.
